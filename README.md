@@ -70,3 +70,11 @@ pip install -r requirements.txt
 ```
 
 > **Note:** Always ensure `(rag-env)` is visible at the beginning of your terminal prompt before installing packages or running the project.
+
+
+## Usage : 
+```
+uvicorn main:app --host 0.0.0.0 --port 5000
+```
+
+> **Note:** Can change a host value and port value as you want 
